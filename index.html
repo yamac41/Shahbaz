@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Senior Full Stack Engineer portfolio. Node.js, React, TypeScript, Python. Scalable SaaS, distributed systems, and AI-powered features."
+    />
+    <title>Shahbaz Hussain | Senior Full Stack Engineer</title>
+
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+
+    <!-- Swiper (projects carousel) -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+
+    <!-- Preload key imagery -->
+    <link rel="preload" as="image" href="./assets/images/me.png" />
+    <link rel="preload" as="image" href="./assets/projects/groupon.png" />
+    <link rel="preload" as="image" href="./assets/projects/beetech.png" />
+    <link rel="preload" as="image" href="./assets/projects/hcltech.png" />
+    <link rel="preload" as="image" href="./assets/projects/platinumlist.png" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#about">Skip to content</a>
+
+    <div class="progress" aria-hidden="true">
+      <div class="progress__bar" id="progressBar"></div>
+    </div>
+
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Go to top">
+          <span class="brand__dot" aria-hidden="true"></span>
+          <span class="brand__name">Shahbaz</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <a class="nav__link" href="#about" data-nav="about">About</a>
+          <a class="nav__link" href="#skills" data-nav="skills">Skills</a>
+          <a class="nav__link" href="#experience" data-nav="experience">Experience</a>
+          <a class="nav__link" href="#projects" data-nav="projects">Projects</a>
+          <a class="nav__link" href="#contact" data-nav="contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            class="icon-btn"
+            id="themeToggle"
+            type="button"
+            aria-label="Toggle theme"
+          >
+            <span aria-hidden="true" class="icon-btn__icon" id="themeIcon">☾</span>
+          </button>
+          <button
+            class="menu-btn"
+            type="button"
+            id="menuBtn"
+            aria-label="Open menu"
+            aria-expanded="false"
+          >
+            <span class="menu-btn__lines" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-menu" id="mobileMenu" hidden>
+        <div class="container mobile-menu__inner">
+          <a class="mobile-link" href="#about" data-mobile-nav="about">About</a>
+          <a class="mobile-link" href="#skills" data-mobile-nav="skills">Skills</a>
+          <a class="mobile-link" href="#experience" data-mobile-nav="experience">Experience</a>
+          <a class="mobile-link" href="#projects" data-mobile-nav="projects">Projects</a>
+          <a class="mobile-link" href="#contact" data-mobile-nav="contact">Contact</a>
+          <div class="mobile-menu__divider" aria-hidden="true"></div>
+          <a
+            class="mobile-link mobile-link--subtle"
+            href="mailto:shahbaz888.hussain@gmail.com"
+            aria-label="Email Shahbaz"
+          >
+            shahbaz888.hussain@gmail.com
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section-pad" aria-labelledby="heroTitle">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Senior Full Stack Engineer • Distributed Systems • AI</p>
+            <h1 class="hero-title" id="heroTitle">
+              Shahbaz Hussain
+              <span class="hero-title__accent" aria-hidden="true"></span>
+            </h1>
+            <p class="hero-subtitle">
+              I build scalable SaaS platforms and high-performance web products with
+              <strong>Node.js</strong>, <strong>React</strong>, <strong>TypeScript</strong>, and
+              <strong>Python</strong>.
+            </p>
+            <p class="hero-roles">
+              <span class="hero-roles__label">Focus:</span>
+              <span class="typed" id="typed" aria-live="polite"></span>
+            </p>
+
+            <div class="hero-cta">
+              <a class="btn btn--primary" href="#projects">View Projects</a>
+              <a class="btn btn--ghost" href="#contact">Let’s Connect</a>
+              <button
+                class="btn btn--ghost btn--compact"
+                type="button"
+                id="copyEmail"
+                data-email="shahbaz888.hussain@gmail.com"
+              >
+                Copy Email
+              </button>
+            </div>
+
+            <div class="hero-meta" role="list" aria-label="Quick highlights">
+              <div class="meta-pill" role="listitem">
+                <span class="meta-pill__k">12+</span>
+                <span class="meta-pill__v">Years shipping SaaS</span>
+              </div>
+              <div class="meta-pill" role="listitem">
+                <span class="meta-pill__k">Millions</span>
+                <span class="meta-pill__v">User-scale platforms</span>
+              </div>
+              <div class="meta-pill" role="listitem">
+                <span class="meta-pill__k">AI</span>
+                <span class="meta-pill__v">Recommendations & search</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="avatar-card" aria-hidden="true">
+              <img class="avatar" src="./assets/images/me.png" alt="" loading="eager" />
+              <div class="avatar-card__glow"></div>
+            </div>
+
+            <div class="glass-panel hero-panel" role="region" aria-label="Signature strengths">
+              <h2 class="panel-title">What I’m known for</h2>
+              <ul class="panel-list">
+                <li>Microservices + robust API contracts</li>
+                <li>Observability, reliability, and incident readiness</li>
+                <li>SSR performance, caching, and UX-driven speed</li>
+                <li>LLM/semantic-search integrations in production</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad" id="about" data-section="about" aria-labelledby="aboutTitle">
+        <div class="container grid-two">
+          <div>
+            <h2 class="section-title" id="aboutTitle">About</h2>
+            <p class="lead">
+              Senior Full Stack Engineer with <strong>12+ years</strong> delivering customer-facing
+              platforms at massive scale. I lead end-to-end platform work: system design, implementation,
+              observability, and iteration—while keeping engineering velocity and maintainability high.
+            </p>
+            <p class="muted">
+              My core strengths are distributed systems, microservices, performance engineering, and bringing AI
+              capabilities to real user workflows.
+            </p>
+            <div class="about-highlights" role="list" aria-label="About highlights">
+              <div class="about-chip" role="listitem">Architecture & system design</div>
+              <div class="about-chip" role="listitem">Performance + reliability</div>
+              <div class="about-chip" role="listitem">AI-powered product features</div>
+            </div>
+          </div>
+
+          <div class="glass-panel">
+            <h3 class="panel-title">Tech Snapshot</h3>
+            <div class="tag-wrap" role="list" aria-label="Technology tags">
+              <span class="tag" role="listitem">Node.js</span>
+              <span class="tag" role="listitem">React / Next.js</span>
+              <span class="tag" role="listitem">TypeScript</span>
+              <span class="tag" role="listitem">Python</span>
+              <span class="tag" role="listitem">REST + GraphQL</span>
+              <span class="tag" role="listitem">Redis</span>
+              <span class="tag" role="listitem">AWS / Kubernetes</span>
+              <span class="tag" role="listitem">CI/CD</span>
+              <span class="tag" role="listitem">Semantic search</span>
+              <span class="tag" role="listitem">LLM integrations</span>
+            </div>
+            <div class="panel-divider" aria-hidden="true"></div>
+            <a class="btn btn--small btn--primary" href="#experience">See Experience</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad" id="skills" data-section="skills" aria-labelledby="skillsTitle">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title" id="skillsTitle">Skills</h2>
+              <p class="muted">A practical toolkit for building and scaling production systems.</p>
+            </div>
+            <div class="skill-filter" aria-label="Skill categories">
+              <button class="chip chip--active" type="button" data-skill-filter="all">All</button>
+              <button class="chip" type="button" data-skill-filter="frontend">Frontend</button>
+              <button class="chip" type="button" data-skill-filter="backend">Backend</button>
+              <button class="chip" type="button" data-skill-filter="platform">Platform</button>
+              <button class="chip" type="button" data-skill-filter="ai">AI</button>
+            </div>
+          </div>
+
+          <div class="skills-grid" id="skillsGrid">
+            <!-- JS will render these for easy filtering -->
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad" id="experience" data-section="experience" aria-labelledby="expTitle">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title" id="expTitle">Experience</h2>
+              <p class="muted">End-to-end platform leadership, from architecture to production reliability.</p>
+            </div>
+          </div>
+
+          <div class="timeline" role="list" aria-label="Work experience timeline">
+            <article class="t-card" role="listitem">
+              <div class="t-marker" aria-hidden="true"></div>
+              <div class="t-body">
+                <div class="t-top">
+                  <h3 class="t-title">Groupon</h3>
+                  <span class="t-meta">Senior Full Stack Engineer • Remote • May 2022 – Dec 2025</span>
+                </div>
+                <p class="t-desc">
+                  Owned end-to-end delivery of large-scale customer-facing platform initiatives across React,
+                  Next.js, Node.js, TypeScript, and Python systems serving millions of users.
+                </p>
+                <ul class="t-list">
+                  <li>Led architecture decisions balancing scalability, latency, and maintainability.</li>
+                  <li>Improved frontend performance via SSR optimization, caching, and rendering changes.</li>
+                  <li>Designed REST/GraphQL API contracts and microservices for faster team velocity.</li>
+                  <li>Built backend services with Redis caching, async workflows, and queue-based workflows.</li>
+                  <li>Raised observability/reliability with monitoring, tracing, and incident response.</li>
+                  <li>Delivered AI-powered recommendations and personalization for engagement + conversion.</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="t-card" role="listitem">
+              <div class="t-marker" aria-hidden="true"></div>
+              <div class="t-body">
+                <div class="t-top">
+                  <h3 class="t-title">BeeTech</h3>
+                  <span class="t-meta">Full Stack Developer • Remote • Jul 2016 – Apr 2022</span>
+                </div>
+                <p class="t-desc">
+                  Designed and scaled B2B SaaS platforms from MVP to production across healthcare and fintech domains.
+                </p>
+                <ul class="t-list">
+                  <li>Built modular, reusable frontend architectures to improve consistency and efficiency.</li>
+                  <li>Developed secure REST APIs, authentication flows, and third-party integrations.</li>
+                  <li>Modernized legacy systems to improve stability and UX.</li>
+                  <li>Deployed multi-tenant SaaS using AWS/Azure, Docker, Kubernetes, and CI/CD pipelines.</li>
+                  <li>Supported Terraform-based infrastructure automation and microservices adoption.</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="t-card" role="listitem">
+              <div class="t-marker" aria-hidden="true"></div>
+              <div class="t-body">
+                <div class="t-top">
+                  <h3 class="t-title">HCLTech</h3>
+                  <span class="t-meta">JavaScript Developer • Onsite • Jul 2012 – Jun 2016</span>
+                </div>
+                <p class="t-desc">
+                  Developed responsive enterprise interfaces with modern JavaScript/TypeScript and popular UI frameworks.
+                </p>
+                <ul class="t-list">
+                  <li>Delivered data-driven UI integrating REST APIs.</li>
+                  <li>Worked in Agile teams to ship features and resolve production issues.</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad" id="education" aria-labelledby="eduTitle">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title" id="eduTitle">Education</h2>
+              <p class="muted">Formal training that underpins long-term platform and systems work.</p>
+            </div>
+          </div>
+
+          <div class="timeline" role="list" aria-label="Education timeline">
+            <article class="t-card" role="listitem">
+              <div class="t-marker" aria-hidden="true"></div>
+              <div class="t-body">
+                <div class="t-top">
+                  <h3 class="t-title">Bachelor’s Degree — Computer Science</h3>
+                  <span class="t-meta">Jawaharlal Nehru Technological University • Apr 2008 – Jun 2012</span>
+                </div>
+                <p class="t-desc">
+                  Core computer science fundamentals—algorithms, software engineering, and systems thinking—that
+                  continue to inform architecture, performance, and reliability decisions at scale.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad" id="certifications" aria-labelledby="certTitle">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title" id="certTitle">Certifications</h2>
+              <p class="muted">Cloud, platform delivery, and modern web engineering credentials.</p>
+            </div>
+          </div>
+
+          <div class="cert-grid" role="list" aria-label="Professional certifications">
+            <div class="cert-card" role="listitem">
+              <h3 class="cert-card__title">Cloud</h3>
+              <ul class="cert-list">
+                <li>AWS Certified Developer – Associate</li>
+                <li>Microsoft Certified: Azure Developer Associate</li>
+                <li>Microsoft Certified: DevOps Engineer Expert</li>
+              </ul>
+            </div>
+            <div class="cert-card" role="listitem">
+              <h3 class="cert-card__title">Web & Platform</h3>
+              <ul class="cert-list">
+                <li>Node.js Certified Developer (JSNAD)</li>
+                <li>React.js Certification — Coursera</li>
+              </ul>
+            </div>
+            <div class="cert-card" role="listitem">
+              <h3 class="cert-card__title">Programming</h3>
+              <ul class="cert-list">
+                <li>Certified Professional in Python Programming</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="cert-cta">
+            <a class="btn btn--ghost" href="mailto:shahbaz888.hussain@gmail.com?subject=Request%20Resume%20PDF">
+              Request Resume PDF
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad" id="projects" data-section="projects" aria-labelledby="projTitle">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title" id="projTitle">Projects</h2>
+              <p class="muted">
+                A curated set of platforms I’ve helped shape—built for real-world scale with strong engineering
+                fundamentals, performance-first delivery, and production-ready reliability.
+              </p>
+            </div>
+            <div class="section-actions">
+              <button class="btn btn--small btn--ghost" type="button" id="shuffleProjects">
+                Surprise me
+              </button>
+            </div>
+          </div>
+
+          <div class="swiper projectsSwiper" aria-label="Projects carousel">
+            <div class="swiper-wrapper" id="projectsWrapper">
+              <!-- JS will render project slides -->
+            </div>
+            <div class="swiper-pagination" aria-hidden="true"></div>
+            <div class="swiper-button-prev" aria-hidden="true"></div>
+            <div class="swiper-button-next" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad" id="contact" data-section="contact" aria-labelledby="contactTitle">
+        <div class="container grid-two grid-contact">
+          <div>
+            <h2 class="section-title" id="contactTitle">Contact</h2>
+            <p class="lead">
+              Open to senior platform roles, architecture leadership, and AI-enabled product engineering.
+            </p>
+
+            <div class="contact-cards">
+              <div class="glass-panel contact-card">
+                <h3 class="panel-title">Email</h3>
+                <p class="muted">Best for introductions and project discussions.</p>
+                <div class="contact-row">
+                  <a class="btn btn--small btn--primary" href="mailto:shahbaz888.hussain@gmail.com">Email Me</a>
+                  <button
+                    class="btn btn--small btn--ghost"
+                    type="button"
+                    id="copyEmail2"
+                    data-email="shahbaz888.hussain@gmail.com"
+                  >
+                    Copy
+                  </button>
+                </div>
+                <p class="contact-email muted" id="emailStatus" aria-live="polite"></p>
+              </div>
+
+              <div class="glass-panel contact-card">
+                <div class="contact-card__title-row">
+                  <h3 class="panel-title contact-card__title">LinkedIn</h3>
+                  <a
+                    class="social-icon-link social-icon-link--inline"
+                    href="https://www.linkedin.com/in/shahbaz-hussain-20892aa8"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    id="linkedinLink"
+                    aria-label="Open LinkedIn profile in a new tab"
+                  >
+                    <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                      <path
+                        fill="currentColor"
+                        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                      />
+                    </svg>
+                  </a>
+                </div>
+                <p class="muted">Connect for roles, collaborations, and introductions.</p>
+              </div>
+
+              <div class="glass-panel contact-card">
+                <div class="contact-card__title-row">
+                  <h3 class="panel-title contact-card__title">GitHub</h3>
+                  <a
+                    class="social-icon-link social-icon-link--inline"
+                    href="https://github.com/Legend0619"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    id="githubLink"
+                    aria-label="Open GitHub profile in a new tab"
+                  >
+                    <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                      <path
+                        fill="currentColor"
+                        d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+                      />
+                    </svg>
+                  </a>
+                </div>
+                <p class="muted">Open-source and side projects.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-panel contact-form" role="region" aria-label="Quick message">
+            <h3 class="panel-title">Quick Message</h3>
+            <form id="contactForm">
+              <label class="field">
+                <span class="field__label">Your name</span>
+                <input class="field__input" name="name" type="text" autocomplete="name" required maxlength="80" />
+              </label>
+              <label class="field">
+                <span class="field__label">Email</span>
+                <input class="field__input" name="email" type="email" autocomplete="email" required maxlength="120" />
+              </label>
+              <label class="field">
+                <span class="field__label">Message</span>
+                <textarea class="field__textarea" name="message" rows="5" required maxlength="2000"></textarea>
+              </label>
+
+              <div class="form-actions">
+                <button class="btn btn--primary" type="submit">Generate Email</button>
+                <button class="btn btn--ghost" type="reset">Reset</button>
+              </div>
+              <p class="muted small" id="formHint">
+                This form generates a pre-filled email in your mail client (no backend required).
+              </p>
+              <p class="form-status" id="formStatus" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <span class="muted small">© <span id="year"></span> Shahbaz Hussain</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal: project details -->
+    <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+      <div class="modal__backdrop" data-modal-close aria-hidden="true"></div>
+      <div class="modal__panel" role="document">
+        <div class="modal__header">
+          <div>
+            <p class="modal__eyebrow" id="modalEyebrow"></p>
+            <h3 class="modal__title" id="modalTitle"></h3>
+          </div>
+          <button class="icon-btn icon-btn--close" type="button" data-modal-close aria-label="Close modal">
+            <span aria-hidden="true">✕</span>
+          </button>
+        </div>
+
+        <div class="modal__content" id="modalContent">
+          <!-- filled by JS -->
+        </div>
+
+        <div class="modal__footer">
+          <a class="btn btn--ghost" href="#contact" data-modal-close>Get in touch</a>
+          <a
+            class="btn btn--primary"
+            id="modalVisitLink"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            hidden
+          >
+            Visit site
+          </a>
+          <button class="btn btn--ghost" type="button" data-modal-close>Close</button>
+        </div>
+      </div>
+    </div>
+
+    <button class="fab" type="button" id="backToTop" aria-label="Back to top" hidden>
+      ↑
+    </button>
+
+    <!-- Typed.js + Swiper + App JS -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12/lib/typed.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script defer src="./script.js"></script>
+  </body>
+</html>
+
