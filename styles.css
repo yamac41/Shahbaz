@@ -766,9 +766,10 @@ html[data-theme="light"] .site-header {
 .proj-head {
   padding: 16px 16px 12px;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
   gap: 12px;
+  min-height: 106px; /* fixed header height for consistent description top */
 }
 .proj-logo {
   width: 56px;
@@ -812,6 +813,11 @@ html[data-theme="light"] .site-header {
   font-weight: 700;
   line-height: 1.4;
   font-size: 0.95rem;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  min-height: 2.8em;
 }
 .proj-body {
   padding: 0 16px 0;
@@ -832,12 +838,10 @@ html[data-theme="light"] .site-header {
   color: var(--muted);
   line-height: 1.7;
   font-size: 0.98rem;
-  /* Keeps description height consistent across cards. */
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 3;
-  overflow: hidden;
-  min-height: 5.1em;
+  /* Allow full description text to show. */
+  display: block;
+  overflow: visible;
+  min-height: auto;
 }
 .proj-footer {
   margin-top: auto;

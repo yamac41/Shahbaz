@@ -269,7 +269,7 @@
     {
       id: "beetech",
       title: "BeeTech",
-      subtitle: "Technology & digital solutions (Albania)",
+      subtitle: "Technology & digital solutions",
       url: "https://beetech.al",
       image: "./assets/projects/beetech.png",
       description:
